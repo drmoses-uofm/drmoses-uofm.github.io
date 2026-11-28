@@ -1,19 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Drew Moses — Portfolio</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 650px; margin: 15vh auto; padding: 0 20px; line-height: 1.6; color: #222; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Drew Moses | Professional Portfolio</title>
+    <meta name="description" content="Personal academic and professional portfolio showcasing projects, experience, education, and publications.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
+
 <body>
-  <h1>Drew Moses</h1>
+
+<header class="site-header">
+    <nav class="navbar container">
+        <a href="index.html" class="site-logo">Drew Moses</a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="experience/">Experience</a>
+            <a href="projects/">Projects</a>
+            <a href="publications/">Publications</a>
+            <a href="resume/">Resume</a>
+            <button id="theme-toggle" class="theme-toggle"
+                    aria-label="Toggle dark mode">☾</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- INTRODUCTION -->
+    <section class="hero container">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Drew Moses</span>.</h1>
+
+            <h2>Student / Researcher / Professional</h2>
+
+            <p class="hero-description">
+                I am interested in Electrical Engineering, with a focus on
+                MEMS, sustainable materials, and
+                research.
+                This website showcases my academic background, professional
+                experience, and selected projects.
+            </p>
+
+            <div class="hero-actions">
+                <a href="projects/" class="button button-primary">
+                    Explore My Work
+                </a>
+
+                <a href="resume/" class="button button-outline">
+                    View Resume
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/drmoses-uofm"
+                   target="_blank" rel="noopener noreferrer">GitHub</a>
+
+                <a href="https://www.linkedin.com/in/YOUR_USERNAME/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+                <a href="mailto:drmoses@umich.edu">Email</a>
+            </div>
+        </div>
+
+        <!-- Optional profile image -->
+        <div class="hero-image">
+            <img src="assets/images/profile.jpg"
+                 alt="Portrait of Your Name"
+                 onerror="this.parentElement.style.display='none'">
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="section container">
+        <div class="section-heading">
+            <p class="eyebrow">INTRODUCTION</p>
+            <h2>About Me</h2>
+        </div>
+
+        <p class="section-text">
+            Write a short biography here. Introduce your academic or
+            professional background, what motivates you, and the areas
+            you are currently exploring.
+
+            You can also mention your interests outside of work if
+            appropriate.
+        </p>
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section class="section section-muted">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">BACKGROUND</p>
+                <h2>Education</h2>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-date">202X – Present</div>
+                    <div>
+                        <h3>Degree / Program Name</h3>
+                        <p class="item-subtitle">University Name</p>
+                        <p>
+                            Relevant coursework, academic interests,
+                            achievements, or other details.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section container">
+        <div class="section-heading">
+            <p class="eyebrow">SELECTED WORK</p>
+            <h2>Featured Projects</h2>
+            <p>Some projects I have worked on.</p>
+        </div>
+
+        <div class="card-grid">
+
+            <article class="content-card">
+                <span class="card-category">PROJECT / RESEARCH</span>
+                <h3>Project One</h3>
+                <p>
+                    Briefly describe the project, the problem it addresses,
+                    and what you accomplished.
+                </p>
+                <p class="tech-stack">Python · Data Analysis · Research</p>
+                <a href="projects/" class="text-link">Learn more →</a>
+            </article>
+
+            <article class="content-card">
+                <span class="card-category">TECHNICAL PROJECT</span>
+                <h3>Project Two</h3>
+                <p>
+                    Describe another project, including its purpose
+                    and your individual contributions.
+                </p>
+                <p class="tech-stack">HTML · CSS · JavaScript</p>
+                <a href="projects/" class="text-link">Learn more →</a>
+            </article>
+
+        </div>
+
+        <a href="projects/" class="section-link">View all projects →</a>
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section class="section section-muted">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">PROFESSIONAL JOURNEY</p>
+                <h2>Recent Experience</h2>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-date">202X – Present</div>
+                    <div>
+                        <h3>Position / Role</h3>
+                        <p class="item-subtitle">Organization Name</p>
+                        <p>
+                            Briefly describe your responsibilities,
+                            accomplishments, and contributions.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <a href="experience/" class="section-link">
+                View professional experience →
+            </a>
+        </div>
+    </section>
+
+
+    <!-- PUBLICATIONS -->
+    <section class="section container">
+        <div class="section-heading">
+            <p class="eyebrow">RESEARCH & SCHOLARSHIP</p>
+            <h2>Publications</h2>
+        </div>
+
+        <p class="section-text">
+            Research publications, conference presentations, technical
+            reports, and other scholarly contributions will be listed here.
+        </p>
+
+        <a href="publications/" class="section-link">
+            View publications →
+        </a>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section section-muted">
+        <div class="container contact-section">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>Let's Connect.</h2>
+            <p>
+                Interested in collaborating, discussing research,
+                or exploring professional opportunities?
+                Feel free to reach out.
+            </p>
+
+            <a href="mailto:drmoses@umich.edu"
+               class="button button-primary">
+                Contact Me
+            </a>
+        </div>
+    </section>
+
+</main>
   <p>Portfolio showcasing work experience, projects, and research. Full site launching soon.</p>
-    <footer style="margin-top: 4rem; font-size: 0.85rem; color: #666;">
+
+
+<footer class="site-footer", style="margin-top: 4rem; font-size: 0.85rem; color: #666;">
+    <div class="container footer-content">
     <p>&copy; 2026 Drew Moses. All rights reserved for personal biographical materials. 
     Site code licensed under the <a href="https://mit-license.org">MIT License</a>.</p>
-  </footer>
+
+        <div class="footer-links">
+            <a href="https://github.com/drmoses-uofm"
+               target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/YOUR_USERNAME/"
+               target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="mailto:drmoses@umich.edu">Email</a>
+        </div>
+    </div>
+</footer>
+
 </body>
 </html>
