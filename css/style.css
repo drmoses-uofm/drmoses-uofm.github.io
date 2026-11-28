@@ -676,3 +676,9 @@ button {
         transition-duration: 0.01ms !important;
     }
 }
+
+/*      FOR HIDDING UN-NECESSARY SECTIONS      */
+
+.hidden-section {
+    display: none !important;
+}
